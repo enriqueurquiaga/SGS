@@ -1,0 +1,11 @@
+backend/
+ ├── main.py
+ ├── database.py
+ ├── models.py
+ ├── auth.py
+
+mobile/
+ └── Flutter app
+
+admin/
+ └── Dashboard
